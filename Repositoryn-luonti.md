@@ -1,0 +1,1 @@
+# Loin githubiin uuden repositorin nimeltä Matemaatiikka, aplikaation (sovelluksen tarkoituksena) on tehdä erilaisia matemaatisia tehtäviä
