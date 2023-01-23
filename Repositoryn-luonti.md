@@ -6,5 +6,5 @@ Public: Julkinen
 Add a README file -> laitetaan rasti
 Add .gitignoreen valitsin Python 
 Create repositorory 
-Tämän jälkeen aukeaa ikkunana josta valitaan: Open github destop seuraavassa ikkunassa valitaan 
+Tämän jälkeen githubissa code-välilehdellä valitaan code näppäintä painamalla Open with GitHub Dekstop -> Avaa github dekstop  
   
